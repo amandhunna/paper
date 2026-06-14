@@ -1,0 +1,36 @@
+- id: CS1-wrong-alias
+  description: Tenant tileset alias mismatch (T1)
+  authTenant: tenant_a
+  configFile: fixtures/map-config/utility-alpha/map-config.wrong-alias.json
+  expected: [T1]
+
+- id: CS3-missing-suffix
+  description: Multi-state suffix list missing (T9)
+  authTenant: utility-alpha
+  configFile: fixtures/map-config/utility-alpha/map-config.missing-suffix.json
+  expected: [T9]
+
+- id: CS4-hierarchy-collision
+  description: Circuit line wins over hierarchy click (T7)
+  probe:
+    mode: hierarchyExplore
+    expectedHierarchyClick: true
+    topFeatureSource: network-circuits
+    topFeatureLayerType: line
+  expected: [T7, T6]
+
+- id: CS5-valid-config
+  description: Valid utility-alpha config passes
+  authTenant: utility-alpha
+  configFile: fixtures/map-config/utility-alpha/map-config.valid.json
+  expected: []
+
+- id: CS-regions-geojson
+  description: Valid regions GeoJSON
+  geojsonFile: fixtures/geojson/utility-alpha/regions.geojson
+  expected: []
+
+- id: CS-invalid-geojson
+  description: Unclosed ring in boundary (T5)
+  geojsonFile: fixtures/geojson/utility-alpha/boundary-invalid.geojson
+  expected: []

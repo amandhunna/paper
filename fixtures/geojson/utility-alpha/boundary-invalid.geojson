@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Invalid bowtie polygon" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-93.7, 33.1],
+            [-93.5, 33.3],
+            [-93.7, 33.3],
+            [-93.5, 33.1],
+            [-93.7, 33.1]
+          ]
+        ]
+      }
+    }
+  ]
+}

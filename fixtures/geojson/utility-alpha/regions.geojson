@@ -1,0 +1,68 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "level": "state",
+        "state": "NV",
+        "name": "North Valley"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-94.2, 32.8],
+            [-92.8, 32.8],
+            [-92.8, 33.6],
+            [-94.2, 33.6],
+            [-94.2, 32.8]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "level": "region",
+        "state": "NV",
+        "region_id": "R1",
+        "name": "Delta Region"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-94.0, 33.0],
+            [-93.2, 33.0],
+            [-93.2, 33.5],
+            [-94.0, 33.5],
+            [-94.0, 33.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "level": "subregion",
+        "state": "NV",
+        "region_id": "R1",
+        "subreg_id": "SR1",
+        "name": "East Delta"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-93.8, 33.1],
+            [-93.4, 33.1],
+            [-93.4, 33.4],
+            [-93.8, 33.4],
+            [-93.8, 33.1]
+          ]
+        ]
+      }
+    }
+  ]
+}

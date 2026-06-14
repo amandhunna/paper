@@ -1,0 +1,27 @@
+{
+  "name": "@study/probes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "study-inspect": "./src/cli.ts"
+  },
+  "scripts": {
+    "inspect": "tsx src/cli.ts",
+    "evaluate": "tsx src/evaluate.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@study/core": "workspace:*",
+    "@study/taxonomy": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.3",
+    "typescript": "~5.8.3",
+    "vitest": "^3.2.4",
+    "yaml": "^2.8.0"
+  }
+}

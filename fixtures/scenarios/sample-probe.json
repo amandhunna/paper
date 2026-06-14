@@ -1,0 +1,6 @@
+{
+  "mode": "hierarchyExplore",
+  "expectedHierarchyClick": true,
+  "topFeatureSource": "network-circuits",
+  "topFeatureLayerType": "line"
+}

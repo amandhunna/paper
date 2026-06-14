@@ -1,0 +1,12 @@
+- id: CS4-hierarchy-click-policy
+  description: Reproduce hierarchy drill-down vs circuit click (CS4)
+  steps:
+    - Set mode M1 hierarchyExplore
+    - Ensure subRegion and circuit filters empty
+    - Click subregion boundary polygon
+    - Expect drill-down; circuit line click must be ignored
+  expected: [T7]
+  probe:
+    mode: hierarchyExplore
+    expectedHierarchyClick: true
+    topFeatureSource: network-circuits

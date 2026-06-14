@@ -1,0 +1,10 @@
+{
+  "tenant": "utility-alpha",
+  "longitude": -93.5,
+  "latitude": 33.2,
+  "zoom": 7,
+  "minzoom": 5,
+  "maxzoom": 18,
+  "tilesetTenantId": "utility-alpha",
+  "circuitTileStateSuffixes": ["north", "south"]
+}

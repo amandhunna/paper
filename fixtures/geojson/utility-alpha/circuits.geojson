@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "circuit_id": "C101", "name": "Feeder Alpha" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-93.7, 33.15],
+          [-93.55, 33.2],
+          [-93.45, 33.25]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "circuit_id": "C102", "name": "Feeder Beta" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-93.65, 33.12],
+          [-93.5, 33.18],
+          [-93.42, 33.22]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "circuit_id": "C103", "name": "Feeder Gamma" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-93.75, 33.28],
+          [-93.6, 33.32],
+          [-93.48, 33.35]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "tenant": "utility-alpha",
+  "longitude": -93.5,
+  "latitude": 33.2,
+  "zoom": 7,
+  "tilesetTenantId": "utility_wrong_alias"
+}
