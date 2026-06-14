@@ -1,0 +1,7 @@
+---
+description: Fixture naming, scenario YAML schema, evaluate after changes
+globs: "fixtures/**"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-fixtures.md` for fixture conventions and scenario schema.

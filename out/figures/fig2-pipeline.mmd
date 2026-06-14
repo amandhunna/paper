@@ -1,0 +1,17 @@
+flowchart LR
+  s0[Stage0 Reproduce]
+  s1[Stage1 Identity chain]
+  s2[Stage2 Tileset inventory]
+  s3[Stage3 QGIS inspection]
+  s4[Stage4 Runtime probes]
+  s5[Stage5 Classify and fix]
+
+  s0 --> s1
+  s1 --> s2
+  s2 --> s3
+  s3 --> s4
+  s4 --> s5
+
+  s1 --- idChain["normalizeTenantId → map-config → resolveTilesetTenantId"]
+  s4 --- probes["queryRenderedFeatures + classifyFromProbe"]
+  s5 --- table1["Table 1 T1-T13 → fix class"]

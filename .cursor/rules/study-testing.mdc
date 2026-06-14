@@ -1,0 +1,7 @@
+---
+description: Vitest patterns, mandatory test updates, pnpm test + evaluate
+globs: "**/__tests__/**,**/*.test.ts"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-testing.md` for testing standards.

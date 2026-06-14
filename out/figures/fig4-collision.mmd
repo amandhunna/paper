@@ -1,0 +1,19 @@
+flowchart TB
+  subgraph viewport [Viewport side view]
+    direction TB
+    drawLayer[Draw / lasso layers]
+    iconLayer[Icon / overlay layers]
+    lineLayer[Circuit line layers]
+    fillLayer[Hierarchy polygon fill]
+    basemap[Basemap]
+  end
+
+  clickPoint[Click point] --> queryRF[queryRenderedFeatures]
+
+  queryRF --> winner{Top feature?}
+
+  winner -->|Without M1 policy| lineWins[Circuit line wins T7]
+  winner -->|With M1 policy| modeGate[Mode gate ignores non-level-*]
+  modeGate --> drillDown[Hierarchy drill-down]
+
+  fillLayer -.->|fill hit area covers line stroke| lineLayer

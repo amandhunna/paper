@@ -1,0 +1,7 @@
+---
+description: Paper and docs — C1–C5 contributions, case studies, checklist
+globs: "paper/**,docs/**"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-paper-artifacts.md` for paper artifact rules.

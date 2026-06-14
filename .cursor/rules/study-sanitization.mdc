@@ -1,0 +1,6 @@
+---
+description: Sanitized research artifact — no real tenant names or production tilesets
+alwaysApply: true
+---
+
+Read `.agent/rules/study-sanitization.md` for sanitization requirements.

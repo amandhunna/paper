@@ -1,0 +1,7 @@
+---
+description: Sandbox map — MapLibre, M1/M2/M3 modes, defect injectors
+globs: "apps/sandbox/**"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-sandbox-map.md` for sandbox map conventions.

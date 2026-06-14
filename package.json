@@ -11,7 +11,8 @@
     "build": "pnpm -r run build",
     "test": "pnpm -r run test",
     "inspect": "pnpm --filter @study/probes exec tsx src/cli.ts",
-    "evaluate": "pnpm --filter @study/probes exec tsx src/evaluate.ts"
+    "evaluate": "pnpm --filter @study/probes exec tsx src/evaluate.ts",
+    "paper:build": "node out/build.mjs && node out/build.mjs --practitioner"
   },
   "devDependencies": {
     "typescript": "~5.8.3",

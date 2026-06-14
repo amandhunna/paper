@@ -1,0 +1,9 @@
+# Abstract
+
+Multi-tenant web maps for utility infrastructure combine **polygon administrative boundaries** (state, region, subregion) with **line network geometry** (circuits, subcircuits). Both are served as vector tiles derived from utility shapefiles. In production, failures often appear as *interaction defects*—wrong drill-down, blank layers, misaligned boundaries, or incorrect area-of-interest (AOI) circuit selection—while root causes frequently originate in geospatial **metadata contracts** (CRS, datum, source-layer naming, tenant-to-tileset resolution) and in **mixed-geometry collision semantics** (which feature wins on click, whether point-in-polygon includes holes, when line layers are unselectable by fill hit-testing).
+
+We present a case study from a multi-tenant wildfire risk and mitigation planning platform used by electric utilities (anonymized as *utility planning platform*). We contribute: **(C1)** a diagnostic taxonomy linking GIS/tileset defect classes to user-visible symptoms and inspection steps; **(C2)** a tenant-to-pixel inspection pipeline from auth identity through CDN map-config to runtime MapLibre probes; and **(C3)** a mode-aware selection policy for maps that combine hierarchy polygons, circuit lines, and user-drawn AOI lassos.
+
+We evaluate the taxonomy against six production-derived defect cases and a reproducible open-source sandbox with automated scenario tests. Results show that a majority of "frontend map bugs" reduce to five contract violation classes recoverable without changing application business logic. We release inspection probes, selection predicates, and a practitioner checklist for regulated infrastructure map teams.
+
+**Keywords:** vector tiles, web maps, shapefile, CRS, feature collision, hit-testing, utility GIS, wildfire planning

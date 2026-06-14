@@ -19,7 +19,7 @@ Sanitized, standalone reproduction of map inspection and selection concepts — 
 
 ```bash
 pnpm install
-pnpm test              # core + taxonomy tests
+pnpm test              # vitest: core, taxonomy, probes
 pnpm dev               # MapLibre sandbox (http://localhost:5173)
 pnpm inspect -- config --tenant utility-alpha
 pnpm inspect -- geojson fixtures/geojson/utility-alpha/regions.geojson

@@ -1,0 +1,7 @@
+---
+description: Probes CLI — inspect commands, JSON output, scenario evaluator
+globs: "packages/probes/**"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-probes-cli.md` for probes CLI contract.

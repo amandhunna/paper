@@ -1,0 +1,28 @@
+flowchart TB
+  subgraph auth [Identity]
+    authTenant[auth tenant_id]
+    normalize[normalizeTenantId]
+    cdnConfig[CDN map-config JSON]
+    tilesetId[resolveTilesetTenantId]
+  end
+
+  subgraph layers [Tile layers]
+    hierarchy[Polygon hierarchy fill+line]
+    network[Line network layers]
+  end
+
+  subgraph runtime [Map runtime]
+    mapHost[MapLibre MapComponent]
+    clickProbe[queryRenderedFeatures]
+    drawLasso[AOI lasso draw]
+  end
+
+  authTenant --> normalize
+  normalize --> cdnConfig
+  cdnConfig --> tilesetId
+  tilesetId --> hierarchy
+  tilesetId --> network
+  hierarchy --> mapHost
+  network --> mapHost
+  mapHost --> clickProbe
+  mapHost --> drawLasso

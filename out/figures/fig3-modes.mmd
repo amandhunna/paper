@@ -1,0 +1,24 @@
+stateDiagram-v2
+  [*] --> M3: default risk map
+
+  M3 --> M1: enter planning geography
+  M1 --> M2: select subregion or circuit
+  M2 --> M1: clear circuit filter
+  M1 --> M3: exit planning geography
+
+  state M1 {
+    [*] --> hierarchyOnly
+    hierarchyOnly: Clicks on level-* sources only
+    hierarchyOnly: Ignore circuit lines
+  }
+
+  state M2 {
+    [*] --> noClicks
+    noClicks: All feature clicks disabled
+    noClicks: AOI lasso active
+  }
+
+  state M3 {
+    [*] --> fullStack
+    fullStack: All layers interactive
+  }

@@ -1,0 +1,7 @@
+---
+description: TypeScript — ESM, Vitest, no any, @study/* naming
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-typescript.md` for TypeScript standards.

@@ -1,0 +1,6 @@
+---
+description: Study monorepo — pnpm, @study/* boundaries, commands
+alwaysApply: true
+---
+
+Read `.agent/rules/study-monorepo-core.md` for all monorepo standards.

@@ -1,0 +1,7 @@
+---
+description: Core and taxonomy packages — selection policy, T1–T13, pure functions
+globs: "packages/core/**,packages/taxonomy/**"
+alwaysApply: false
+---
+
+Read `.agent/rules/study-core-packages.md` for core/taxonomy package rules.
